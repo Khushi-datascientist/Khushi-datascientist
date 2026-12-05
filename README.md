@@ -1,22 +1,22 @@
-# Hi , I'm Khushi
+# Hi, I'm Khushi
 
-### AI & Data Science Graduate
+### AI & Data Science Graduate | Aspiring AI/ML Engineer
 
- Passionate about Artificial Intelligence, Machine Learning, Data Science, and Python.
+Passionate about Artificial Intelligence, Machine Learning, Data Science, and Python.
 
- Building AI & Data Science projects with Python and Machine Learning.
+Building practical AI and Data Science projects using Python, Machine Learning, and modern AI technologies.
 
- Currently learning  Machine Learning, TensorFlow, NLP, and Data Science.
+Currently exploring Machine Learning, TensorFlow, NLP, Large Language Models (LLMs), and API development.
 
-🎯 Looking for opportunities as an AI/ML Engineer, Data Scientist, or Data Analyst.
+Seeking opportunities as an AI/ML Engineer, Data Scientist, or Data Analyst.
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 AI & Data Science Graduate
--  Interested in Artificial intelligence and  Machine Learning,Data Science , NLP, and Data Analysis
--  Continuously improving my skills through hands-on projects
-- 🎯 Looking for opportunities in AI, Machine Learning, Data Science, and Data Analytics
-
+- AI & Data Science Graduate (2026)
+- Interested in Artificial Intelligence, Machine Learning, NLP, LLMs, and Data Analytics.
+- Building hands-on projects in Python, Machine Learning, and Data Science.
+- Continuously learning and improving my technical skills.
+- Open to entry-level opportunities in AI/ML, Data Science, and Data Analytics.
 
 ## Tech Stack
 
@@ -30,25 +30,30 @@
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- TensorFlow
 - PyTorch
-- NLTK 
+- NLTK
+- FastAPI
 
-**Tools**
+**AI & Machine Learning**
+- Machine Learning
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Data Analysis
+- Predictive Modeling
+
+**Tools & Platforms**
 - Jupyter Notebook
 - GitHub
 - VS Code
 - Google Colab
+- Docker
 
 **Databases**
 - Oracle SQL
 
+## Connect with Me
 
-##  Connect with Me
+- LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/in/itz-khushi)
+- GitHub: [Khushi-datascientist](https://github.com/Khushi-datascientist)
 
--  LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/in/itz-khushi)
-
-##  GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Khushi-datascientist&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi-datascientist&layout=compact&theme=github_dark)
