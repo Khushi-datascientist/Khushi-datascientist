@@ -31,7 +31,7 @@
 - Seaborn
 - Scikit-learn
 - PyTorch
-- NLTK (learning)
+- NLTK 
 
 **Tools**
 - Jupyter Notebook
