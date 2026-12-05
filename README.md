@@ -30,7 +30,7 @@
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- TensorFlow (Learning)
+- PyTorch
 - NLTK (learning)
 
 **Tools**
@@ -41,8 +41,6 @@
 
 **Databases**
 - Oracle SQL
-- MySQL
-
 ## 📫 Connect with Me
 
 - 💼 LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/in/itz-khushi)
