@@ -12,48 +12,74 @@ Seeking opportunities as an AI/ML Engineer, Data Scientist, or Data Analyst.
 
 ## About Me
 
-- AI & Data Science Graduate (2026)
-- Interested in Artificial Intelligence, Machine Learning, NLP, LLMs, and Data Analytics.
-- Building hands-on projects in Python, Machine Learning, and Data Science.
-- Continuously learning and improving my technical skills.
-- Open to entry-level opportunities in AI/ML, Data Science, and Data Analytics.
+▹ AI & Data Science Graduate (2026)
+
+▹ Interested in Artificial Intelligence, Machine Learning, NLP, LLMs, and Data Analytics.
+
+▹ Building hands-on projects in Python, Machine Learning, and Data Science.
+
+▹ Continuously learning and improving my technical skills.
+
+▹ Open to entry-level opportunities in AI/ML, Data Science, and Data Analytics.
 
 ## Tech Stack
 
 **Programming Languages**
-- Python
-- SQL
+
+▹ Python
+
+▹ SQL
 
 **Libraries & Frameworks**
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- TensorFlow
-- PyTorch
-- NLTK
-- FastAPI
+
+▹ Pandas
+
+▹ NumPy
+
+▹ Matplotlib
+
+▹ Seaborn
+
+▹ Scikit-learn
+
+▹ TensorFlow
+
+▹ PyTorch
+
+▹ NLTK
+
+▹ FastAPI
 
 **AI & Machine Learning**
-- Machine Learning
-- Natural Language Processing (NLP)
-- Large Language Models (LLMs)
-- Data Analysis
-- Predictive Modeling
+
+▹ Machine Learning
+
+▹ Natural Language Processing (NLP)
+
+▹ Large Language Models (LLMs)
+
+▹ Data Analysis
+
+▹ Predictive Modeling
 
 **Tools & Platforms**
-- Jupyter Notebook
-- GitHub
-- VS Code
-- Google Colab
-- Docker
+
+▹ Jupyter Notebook
+
+▹ GitHub
+
+▹ VS Code
+
+▹ Google Colab
+
+▹ Docker
 
 **Databases**
-- Oracle SQL
+
+▹ Oracle SQL
 
 ## Connect with Me
 
-- LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/in/itz-khushi)
-- GitHub: [Khushi-datascientist](https://github.com/Khushi-datascientist)
+▹ LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/in/itz-khushi)
 
+▹ GitHub: [Khushi-datascientist](https://github.com/Khushi-datascientist)
